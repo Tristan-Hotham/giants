@@ -20,12 +20,14 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-This licence covers the code in code/, release/ and reddit/ and the page scripts.
+The MIT licence above covers the author’s original software.
 
-The derived data (data/) and the text of the page, README, paper and figures are released under the
-Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International licence (CC BY-NC-SA 4.0),
-https://creativecommons.org/licenses/by-nc-sa/4.0/ , because they draw on the Hull Domesday Project data
-(J.J.N. Palmer, George Slater and the University of Hull, CC BY-NC-SA).
-Other source data: OS Open Names and ONS boundaries, Contains OS data (c) Crown copyright and database
-right 2026, Open Government Licence v3.0; OpenStreetMap contributors, ODbL; Itiner-e, CC BY 4.0;
-Wikidata, CC0; AWS Terrain Tiles (Mapzen/Tilezen), see https://github.com/tilezen/joerd/blob/master/docs/attribution.md
+Monument records and place names
+
+The published study identifies CC BY-SA 4.0 for the author’s material. Irish monument records are credited to the National Monuments Service under CC BY 4.0. OpenStreetMap data retain ODbL 1.0, © OpenStreetMap contributors. Preserve the Ordnance Survey, terrain and other credits in the source list.
+
+As stated in README.md, the author’s original text and derived data are CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/) where the author holds the relevant rights. Third-party material, including separately licensed database components, retains its own terms.
+
+https://opendatacommons.org/licenses/odbl/1-0/index.html
+
+See README.md for source-specific credits and citations.
