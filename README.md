@@ -1,3 +1,5 @@
+> **Release note, 16 December 2026.** The corrected LICENSE covers the original code under MIT and the author’s text and derived data under CC BY-SA 4.0 where the author holds the rights. The Hull Domesday notice in the original archive was unrelated. See LICENSE for separate source terms. See [LICENCES.md](LICENCES.md) for component terms. The methods below describe the original study.
+
 # Giants in the Landscape
 
 Did people explain big things with big people? Giant's Grave, Giant's Chair, Giant's Causeway, Giant Hill, the Cerne Abbas Giant and the Long Man, Gog and Magog, Wade, Cormoran, Bran. This study gathers 331 giant-named places in Britain and Ireland (OS Open Names, the Irish Sites and Monuments Record, OpenStreetMap, and open barrow, megalith and hillfort datasets), all 1,849 Irish megalithic tombs with the names the Ordnance Survey maps gave them, and 33 giant legends tied to places by written sources. It asks what giants are attached to, whether giant monuments are bigger or more prominent than ordinary monuments of the same kind nearby, and whether giant names sit closer to prehistoric monuments than matched ordinary names.
