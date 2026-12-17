@@ -58,3 +58,5 @@ Derived data (`data/`) and text are released under CC BY-SA 4.0; parts derive fr
 Hotham, T. (2026) *Giants in the Landscape: did people explain big things with big people?* Data study and paper. Zenodo. https://doi.org/10.5281/zenodo.23691920
 
 I wrote the text, with drafting and editing assistance from Claude (Anthropic), which also helped prepare the analysis code. I reviewed and checked all text and results.
+
+[File-specific terms and current download](REUSE.md)
